@@ -79,6 +79,7 @@ The custom JavaScript file enhances the user experience through the following fe
 - **Scroll Progress Indicator:** Displays the user's progress while scrolling through the page.
 - **Active Navigation Highlighting:** Highlights the navigation link corresponding to the section currently in view.
 - **Sliding Navigation Indicator:** Animates an underline beneath the active or hovered navigation link.
+- **Scroll Reveal Animations:** Section headings, cards, and contact/footer blocks fade and slide into view as they enter the screen, with staggered timing and reduced-motion support.
 
 ## 🚀 Development Progress
 
