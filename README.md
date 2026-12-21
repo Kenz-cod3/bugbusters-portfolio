@@ -94,9 +94,9 @@ The custom JavaScript file enhances the user experience through the following fe
 - [x] Develop portfolio content and team sections.
 - [x] Deploy website to Hostinger.
 - [x] Configure GitHub version control and deployment workflow.
-- [ ] Continue website improvements and customization.
-- [ ] Perform final responsiveness and functionality testing.
-- [ ] Test website across different browsers.
+- [x] Continue website improvements and customization.
+- [x] Perform final responsiveness and functionality testing.
+- [x] Test website across different browsers.
 
 ## 👥 Team Members
 
