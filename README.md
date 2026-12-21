@@ -1,4 +1,3 @@
-
 # BugBusters — WordPress Professional Portfolio
 
 ## 🌐 Live Website
@@ -39,6 +38,8 @@ The portfolio showcases the team's members, skills, projects, and professional i
 
 ```text
 bugbusters-portfolio/
+├── .github/
+│   └── workflows/
 ├── .gitignore
 ├── README.md
 └── app/
@@ -99,7 +100,12 @@ The custom JavaScript file enhances the user experience through the following fe
 
 ## 👥 Team Members
 
-*To be updated with the complete names of all group members.*
+| GitHub Account | Full Name | Role |
+|---|---|---|
+| [@Kenz-cod3](https://github.com/Kenz-cod3) | Kenneth Carl M. Milarpis | Programmer |
+| [@AngelCrim21](https://github.com/AngelCrim21) | Angel Grace J. Salingay | Project Manager |
+| [@harveyyy-pro](https://github.com/harveyyy-pro) | Justin Harvey M. Jaraula| Technical Writer |
+| [@jaranillajohnmichael26-cyber](https://github.com/jaranillajohnmichael26-cyber) | John Michael C. Jaranilla | System Analyst |
 
 ## 🔗 Repository
 
